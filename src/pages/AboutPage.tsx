@@ -2,31 +2,25 @@ import { Award, Feather } from 'lucide-react';
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-[#F5E6DA] py-24">
+    <div className="min-h-screen bg-bege py-24">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h1
-            className="text-4xl md:text-5xl font-serif text-[#4B1E2F] mb-4"
-            style={{ fontFamily: 'Merriweather, serif' }}
-          >
+          <h1 className="text-4xl md:text-5xl font-heading text-vinho mb-4">
             Sobre Lizzie Oliver
           </h1>
-          <div className="h-1 w-24 bg-[#C9A227] mx-auto"></div>
+          <div className="h-1 w-24 bg-dourado mx-auto"></div>
         </div>
 
         <div className="space-y-12">
           <section className="bg-white rounded-lg p-8 md:p-12 shadow-xl">
             <div className="flex items-center mb-6">
-              <Feather className="text-[#C9A227] mr-3" size={32} />
-              <h2
-                className="text-2xl md:text-3xl font-serif text-[#4B1E2F]"
-                style={{ fontFamily: 'Merriweather, serif' }}
-              >
+              <Feather className="text-dourado mr-3" size={32} />
+              <h2 className="text-2xl md:text-3xl font-heading text-vinho">
                 Biografia
               </h2>
             </div>
-            <div className="h-px bg-[#C9A227] mb-6"></div>
-            <div className="space-y-4 text-gray-700 leading-relaxed text-lg">
+            <div className="h-px bg-dourado mb-6"></div>
+            <div className="space-y-4 text-gray-700 font-body leading-relaxed text-lg">
               <p>
                 Lizzie Oliver é uma escritora de fantasia nacional, semifinalista do Prêmio Jabuti,
                 reconhecida por seu estilo inovador e profundo.
@@ -48,16 +42,13 @@ export default function AboutPage() {
 
           <section className="bg-white rounded-lg p-8 md:p-12 shadow-xl">
             <div className="flex items-center mb-6">
-              <Award className="text-[#C9A227] mr-3" size={32} />
-              <h2
-                className="text-2xl md:text-3xl font-serif text-[#4B1E2F]"
-                style={{ fontFamily: 'Merriweather, serif' }}
-              >
+              <Award className="text-dourado mr-3" size={32} />
+              <h2 className="text-2xl md:text-3xl font-heading text-vinho">
                 Reconhecimento
               </h2>
             </div>
-            <div className="h-px bg-[#C9A227] mb-6"></div>
-            <div className="space-y-4 text-gray-700 leading-relaxed text-lg">
+            <div className="h-px bg-dourado mb-6"></div>
+            <div className="space-y-4 text-gray-700 font-body leading-relaxed text-lg">
               <p>
                 O trabalho de Lizzie Oliver tem sido amplamente reconhecido no cenário literário
                 nacional. Como semifinalista do prestigiado Prêmio Jabuti, uma das mais importantes
@@ -76,13 +67,13 @@ export default function AboutPage() {
             </div>
           </section>
 
-          <section className="bg-gradient-to-br from-[#4B1E2F] to-[#C9A227] rounded-lg p-8 md:p-12 shadow-xl text-center">
-            <blockquote className="text-[#F5E6DA] text-xl md:text-2xl font-serif italic leading-relaxed">
+          <section className="bg-gradient-to-br from-vinho to-dourado rounded-lg p-8 md:p-12 shadow-xl text-center">
+            <blockquote className="text-bege text-xl md:text-2xl font-heading italic leading-relaxed">
               "A fantasia nos permite explorar verdades profundas através de mundos imaginários,
               revelando aspectos da natureza humana que muitas vezes permanecem ocultos na
               realidade cotidiana."
             </blockquote>
-            <p className="text-[#F5E6DA] mt-6 font-semibold">— Lizzie Oliver</p>
+            <p className="text-bege font-body mt-6 font-semibold">— Lizzie Oliver</p>
           </section>
         </div>
       </div>

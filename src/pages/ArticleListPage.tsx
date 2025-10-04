@@ -58,24 +58,21 @@ export default function ArticleListPage({ category, onNavigate }: ArticleListPag
   };
 
   return (
-    <div className="min-h-screen bg-[#F5E6DA] py-24">
+    <div className="min-h-screen bg-bege py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <div className="flex justify-center mb-4">
-            <Icon className="text-[#C9A227]" size={48} />
+            <Icon className="text-dourado" size={48} />
           </div>
-          <h1
-            className="text-4xl md:text-5xl font-serif text-[#4B1E2F] mb-4"
-            style={{ fontFamily: 'Merriweather, serif' }}
-          >
+          <h1 className="text-4xl md:text-5xl font-heading text-vinho mb-4">
             {config.title}
           </h1>
-          <p className="text-lg text-gray-700 mb-6">{config.description}</p>
-          <div className="h-1 w-24 bg-[#C9A227] mx-auto"></div>
+          <p className="text-lg font-body text-gray-700 mb-6">{config.description}</p>
+          <div className="h-1 w-24 bg-dourado mx-auto"></div>
         </div>
 
         {loading ? (
-          <div className="text-center text-[#4B1E2F]">Carregando...</div>
+          <div className="text-center font-body text-vinho">Carregando...</div>
         ) : articles.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {articles.map((item) => (
@@ -84,7 +81,7 @@ export default function ArticleListPage({ category, onNavigate }: ArticleListPag
                 className="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1"
               >
                 {item.image_url && (
-                  <div className="h-56 bg-[#E5E5E5] overflow-hidden">
+                  <div className="h-56 bg-cinza overflow-hidden">
                     <img
                       src={item.image_url}
                       alt={item.title}
@@ -93,19 +90,19 @@ export default function ArticleListPage({ category, onNavigate }: ArticleListPag
                   </div>
                 )}
                 <div className="p-6">
-                  <div className="flex items-center text-sm text-gray-600 mb-3">
+                  <div className="flex items-center text-sm font-body text-gray-600 mb-3">
                     <Calendar size={16} className="mr-2" />
                     <time>{formatDate(item.published_at)}</time>
                   </div>
-                  <h2 className="text-xl font-serif text-[#4B1E2F] mb-3 line-clamp-2">
+                  <h2 className="text-xl font-heading text-vinho mb-3 line-clamp-2">
                     {item.title}
                   </h2>
-                  <p className="text-gray-700 mb-4 line-clamp-3 leading-relaxed">
+                  <p className="text-gray-700 font-body mb-4 line-clamp-3 leading-relaxed">
                     {item.summary}
                   </p>
                   <button
                     onClick={() => onNavigate(`/${category}/${item.slug}`)}
-                    className="text-[#C9A227] font-semibold hover:text-[#4B1E2F] transition-colors"
+                    className="text-dourado font-body font-semibold hover:text-vinho transition-colors"
                   >
                     Ler mais →
                   </button>
@@ -115,7 +112,7 @@ export default function ArticleListPage({ category, onNavigate }: ArticleListPag
           </div>
         ) : (
           <div className="text-center bg-white rounded-lg p-12 shadow-lg">
-            <p className="text-[#4B1E2F] text-lg">Nenhum artigo publicado ainda.</p>
+            <p className="text-vinho font-body text-lg">Nenhum artigo publicado ainda.</p>
           </div>
         )}
       </div>

@@ -44,37 +44,34 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F5E6DA] py-24">
+    <div className="min-h-screen bg-bege py-24">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <div className="flex justify-center mb-4">
-            <Mail className="text-[#C9A227]" size={48} />
+            <Mail className="text-dourado" size={48} />
           </div>
-          <h1
-            className="text-4xl md:text-5xl font-serif text-[#4B1E2F] mb-4"
-            style={{ fontFamily: 'Merriweather, serif' }}
-          >
+          <h1 className="text-4xl md:text-5xl font-heading text-vinho mb-4">
             Contato
           </h1>
-          <p className="text-lg text-gray-700 mb-6">
+          <p className="text-lg font-body text-gray-700 mb-6">
             Entre em contato para dúvidas, sugestões ou parcerias.
           </p>
-          <div className="h-1 w-24 bg-[#C9A227] mx-auto"></div>
+          <div className="h-1 w-24 bg-dourado mx-auto"></div>
         </div>
 
         <div className="bg-white rounded-lg p-8 md:p-12 shadow-xl">
           {submitted ? (
             <div className="text-center py-12">
-              <CheckCircle className="text-[#C9A227] mx-auto mb-6" size={64} />
-              <h2 className="text-2xl font-serif text-[#4B1E2F] mb-4">
+              <CheckCircle className="text-dourado mx-auto mb-6" size={64} />
+              <h2 className="text-2xl font-heading text-vinho mb-4">
                 Mensagem enviada com sucesso!
               </h2>
-              <p className="text-gray-700 mb-8">
+              <p className="text-gray-700 font-body mb-8">
                 Obrigada por entrar em contato. Responderei em breve.
               </p>
               <button
                 onClick={() => setSubmitted(false)}
-                className="px-8 py-3 bg-[#C9A227] text-white font-semibold rounded-lg hover:bg-[#4B1E2F] transition-all"
+                className="px-8 py-3 bg-dourado text-white font-body font-semibold rounded-lg hover:bg-vinho transition-all"
               >
                 Enviar nova mensagem
               </button>
@@ -84,7 +81,7 @@ export default function ContactPage() {
               <div>
                 <label
                   htmlFor="name"
-                  className="block text-sm font-semibold text-[#4B1E2F] mb-2"
+                  className="block text-sm font-body font-semibold text-vinho mb-2"
                 >
                   Nome
                 </label>
@@ -95,7 +92,7 @@ export default function ContactPage() {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border-2 border-[#E5E5E5] rounded-lg focus:border-[#C9A227] focus:outline-none transition-colors"
+                  className="w-full px-4 py-3 border-2 border-cinza rounded-lg focus:border-dourado focus:outline-none transition-colors font-body"
                   placeholder="Seu nome completo"
                 />
               </div>
@@ -103,7 +100,7 @@ export default function ContactPage() {
               <div>
                 <label
                   htmlFor="email"
-                  className="block text-sm font-semibold text-[#4B1E2F] mb-2"
+                  className="block text-sm font-body font-semibold text-vinho mb-2"
                 >
                   Email
                 </label>
@@ -114,7 +111,7 @@ export default function ContactPage() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border-2 border-[#E5E5E5] rounded-lg focus:border-[#C9A227] focus:outline-none transition-colors"
+                  className="w-full px-4 py-3 border-2 border-cinza rounded-lg focus:border-dourado focus:outline-none transition-colors font-body"
                   placeholder="seu.email@exemplo.com"
                 />
               </div>
@@ -122,7 +119,7 @@ export default function ContactPage() {
               <div>
                 <label
                   htmlFor="message"
-                  className="block text-sm font-semibold text-[#4B1E2F] mb-2"
+                  className="block text-sm font-body font-semibold text-vinho mb-2"
                 >
                   Mensagem
                 </label>
@@ -133,7 +130,7 @@ export default function ContactPage() {
                   onChange={handleChange}
                   required
                   rows={6}
-                  className="w-full px-4 py-3 border-2 border-[#E5E5E5] rounded-lg focus:border-[#C9A227] focus:outline-none transition-colors resize-none"
+                  className="w-full px-4 py-3 border-2 border-cinza rounded-lg focus:border-dourado focus:outline-none transition-colors resize-none font-body"
                   placeholder="Escreva sua mensagem aqui..."
                 />
               </div>
@@ -147,7 +144,7 @@ export default function ContactPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full flex items-center justify-center px-8 py-4 bg-[#C9A227] text-white font-semibold rounded-lg hover:bg-[#4B1E2F] transition-all transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
+                className="w-full flex items-center justify-center px-8 py-4 bg-dourado text-white font-body font-semibold rounded-lg hover:bg-vinho transition-all transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
               >
                 {loading ? (
                   'Enviando...'
@@ -163,12 +160,12 @@ export default function ContactPage() {
         </div>
 
         <div className="mt-12 text-center">
-          <p className="text-gray-700 mb-4">Você também pode me encontrar em:</p>
+          <p className="text-gray-700 font-body mb-4">Você também pode me encontrar em:</p>
           <a
             href="https://instagram.com/lizzieolivervs"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center text-[#C9A227] hover:text-[#4B1E2F] transition-colors font-semibold"
+            className="inline-flex items-center text-dourado hover:text-vinho transition-colors font-body font-semibold"
           >
             Instagram: @lizzieolivervs
           </a>

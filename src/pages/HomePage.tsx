@@ -40,44 +40,41 @@ export default function HomePage({ onNavigate }: HomePageProps) {
             alt="Banner Lizzie Oliver"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#4B1E2F]/70 via-[#4B1E2F]/60 to-[#4B1E2F]/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-vinho/70 via-vinho/60 to-vinho/80" />
         </div>
 
         <div className="absolute inset-0 opacity-20">
-          <div className="absolute top-20 left-10 text-[#C9A227]">
+          <div className="absolute top-20 left-10 text-dourado">
             <Sparkles size={32} />
           </div>
-          <div className="absolute top-40 right-20 text-[#C9A227]">
+          <div className="absolute top-40 right-20 text-dourado">
             <Sparkles size={24} />
           </div>
-          <div className="absolute bottom-32 left-1/4 text-[#C9A227]">
+          <div className="absolute bottom-32 left-1/4 text-dourado">
             <Sparkles size={28} />
           </div>
-          <div className="absolute bottom-20 right-1/3 text-[#C9A227]">
+          <div className="absolute bottom-20 right-1/3 text-dourado">
             <Sparkles size={20} />
           </div>
         </div>
 
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
-          <h1
-            className="text-5xl md:text-7xl font-serif text-[#C9A227] mb-6 drop-shadow-lg"
-            style={{ fontFamily: 'Merriweather, serif' }}
-          >
+          <h1 className="text-5xl md:text-7xl font-heading text-dourado mb-6 drop-shadow-lg">
             Lizzie Oliver
           </h1>
-          <p className="text-xl md:text-2xl text-[#F5E6DA] mb-8 leading-relaxed drop-shadow-md">
+          <p className="text-xl md:text-2xl font-body text-bege mb-8 leading-relaxed drop-shadow-md">
             Escritora de Fantasia – Semifinalista do Prêmio Jabuti
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button
               onClick={() => onNavigate('/')}
-              className="px-8 py-4 bg-[#C9A227] text-[#4B1E2F] font-semibold rounded-lg hover:bg-[#E5C464] transition-all transform hover:scale-105 shadow-lg"
+              className="px-8 py-4 bg-dourado text-vinho font-body font-semibold rounded-lg hover:bg-[#E5C464] transition-all transform hover:scale-105 shadow-lg"
             >
               Entre aqui
             </button>
             <button
               onClick={() => onNavigate('/leitores-jovens')}
-              className="px-8 py-4 bg-[#F5E6DA] text-[#4B1E2F] font-semibold rounded-lg hover:bg-[#E5E5E5] transition-all transform hover:scale-105 shadow-lg"
+              className="px-8 py-4 bg-bege text-vinho font-body font-semibold rounded-lg hover:bg-cinza transition-all transform hover:scale-105 shadow-lg"
             >
               Leitores Jovens
             </button>
@@ -85,21 +82,18 @@ export default function HomePage({ onNavigate }: HomePageProps) {
         </div>
       </section>
 
-      <section className="py-16 bg-[#F5E6DA]">
+      <section className="py-16 bg-bege">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-center mb-12">
-            <div className="h-px bg-[#C9A227] flex-1 max-w-xs"></div>
-            <h2
-              className="text-3xl md:text-4xl font-serif text-[#4B1E2F] mx-6"
-              style={{ fontFamily: 'Merriweather, serif' }}
-            >
+            <div className="h-px bg-dourado flex-1 max-w-xs"></div>
+            <h2 className="text-3xl md:text-4xl font-heading text-vinho mx-6">
               Últimas Notícias
             </h2>
-            <div className="h-px bg-[#C9A227] flex-1 max-w-xs"></div>
+            <div className="h-px bg-dourado flex-1 max-w-xs"></div>
           </div>
 
           {loading ? (
-            <div className="text-center text-[#4B1E2F]">Carregando...</div>
+            <div className="text-center font-body text-vinho">Carregando...</div>
           ) : latestNews.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {latestNews.map((news) => (
@@ -108,7 +102,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
                   className="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow"
                 >
                   {news.image_url && (
-                    <div className="h-48 bg-[#E5E5E5] overflow-hidden">
+                    <div className="h-48 bg-cinza overflow-hidden">
                       <img
                         src={news.image_url}
                         alt={news.title}
@@ -117,15 +111,15 @@ export default function HomePage({ onNavigate }: HomePageProps) {
                     </div>
                   )}
                   <div className="p-6">
-                    <h3 className="text-xl font-serif text-[#4B1E2F] mb-3 line-clamp-2">
+                    <h3 className="text-xl font-heading text-vinho mb-3 line-clamp-2">
                       {news.title}
                     </h3>
-                    <p className="text-gray-700 mb-4 line-clamp-3 leading-relaxed">
+                    <p className="text-gray-700 font-body mb-4 line-clamp-3 leading-relaxed">
                       {news.summary}
                     </p>
                     <button
                       onClick={() => onNavigate(`/noticias/${news.slug}`)}
-                      className="text-[#C9A227] font-semibold hover:text-[#4B1E2F] transition-colors"
+                      className="text-dourado font-body font-semibold hover:text-vinho transition-colors"
                     >
                       Ler mais →
                     </button>
@@ -134,7 +128,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
               ))}
             </div>
           ) : (
-            <div className="text-center text-[#4B1E2F]">
+            <div className="text-center font-body text-vinho">
               <p>Nenhuma notícia publicada ainda.</p>
             </div>
           )}
@@ -143,7 +137,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
             <div className="text-center mt-12">
               <button
                 onClick={() => onNavigate('/noticias')}
-                className="px-8 py-3 bg-[#4B1E2F] text-[#C9A227] font-semibold rounded-lg hover:bg-[#5C2538] transition-all"
+                className="px-8 py-3 bg-vinho text-dourado font-body font-semibold rounded-lg hover:bg-[#5C2538] transition-all"
               >
                 Ver todas as notícias
               </button>
@@ -157,33 +151,30 @@ export default function HomePage({ onNavigate }: HomePageProps) {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="order-2 lg:order-1">
               <div className="flex items-center mb-6">
-                <BookOpen className="text-[#C9A227] mr-3" size={32} />
-                <h2
-                  className="text-3xl md:text-4xl font-serif text-[#4B1E2F]"
-                  style={{ fontFamily: 'Merriweather, serif' }}
-                >
+                <BookOpen className="text-dourado mr-3" size={32} />
+                <h2 className="text-3xl md:text-4xl font-heading text-vinho">
                   RHOARS – Os Magiciens
                 </h2>
               </div>
-              <p className="text-gray-700 mb-6 leading-relaxed text-lg">
+              <p className="text-gray-700 font-body mb-6 leading-relaxed text-lg">
                 Descubra o universo mágico de RHOARS – Os Magiciens, obra de fantasia nacional que
                 conquistou leitores e levou Lizzie Oliver às semifinais do Prêmio Jabuti.
               </p>
-              <p className="text-gray-700 mb-8 leading-relaxed">
+              <p className="text-gray-700 font-body mb-8 leading-relaxed">
                 Uma história envolvente que mistura magia, aventura e personagens inesquecíveis em
                 um mundo único criado pela imaginação de uma das mais promissoras escritoras de
                 fantasia do Brasil.
               </p>
               <button
                 onClick={() => onNavigate('/livros/rhoars-os-magiciens')}
-                className="px-8 py-4 bg-[#C9A227] text-white font-semibold rounded-lg hover:bg-[#4B1E2F] transition-all transform hover:scale-105 shadow-lg"
+                className="px-8 py-4 bg-dourado text-white font-body font-semibold rounded-lg hover:bg-vinho transition-all transform hover:scale-105 shadow-lg"
               >
                 Conheça o livro
               </button>
             </div>
             <div className="order-1 lg:order-2">
-              <div className="aspect-[3/4] bg-gradient-to-br from-[#4B1E2F] to-[#C9A227] rounded-lg shadow-2xl flex items-center justify-center">
-                <BookOpen className="text-[#F5E6DA]" size={120} />
+              <div className="aspect-[3/4] bg-gradient-to-br from-vinho to-dourado rounded-lg shadow-2xl flex items-center justify-center">
+                <BookOpen className="text-bege" size={120} />
               </div>
             </div>
           </div>
